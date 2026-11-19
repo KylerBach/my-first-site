@@ -159,3 +159,62 @@ footer {
     padding: 15px;
     box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
 }
+
+/* Theme switcher */
+#theme-toggle {
+    margin-top: 8px;
+    padding: 6px 12px;
+    border: 1px solid currentColor;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #183153;
+    font: inherit;
+    cursor: pointer;
+}
+
+nav a:focus-visible,
+#theme-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    gap: 4px clamp(0px, 5vw, 30px);
+}
+
+/* Dark mode */
+body.dark-mode {
+    color-scheme: dark;
+    background-color: #101827;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background-color: #142036;
+}
+
+.dark-mode nav,
+.dark-mode section,
+.dark-mode .image-card {
+    background-color: #1d2d44;
+}
+
+/* Share one text color across the page, headings, captions, and button. */
+body.dark-mode,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode .image-card p,
+.dark-mode #theme-toggle {
+    color: #e6edf7;
+}
+
+.dark-mode a {
+    color: #b4d5ff;
+}
+
+.dark-mode nav a:hover,
+.dark-mode #theme-toggle:hover {
+    background-color: #304b6c;
+}
