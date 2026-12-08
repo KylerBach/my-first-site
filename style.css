@@ -27,13 +27,14 @@ section {
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 8px;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+
 }
 
 /* Section hover effect */
 section:hover {
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
     transform: translateY(-5px);
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 
@@ -47,13 +48,14 @@ header {
     padding: 20px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 100;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+
 }
 
 /* Header hover effect */
 header:hover {
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
     transform: translateY(-5px);
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 /* Header title styling */
